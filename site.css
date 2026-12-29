@@ -1,0 +1,6 @@
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Gabarito;src:url(fonts/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-700.woff2) format("woff2");font-weight:700;font-display:swap}
+body{margin:0;font-family:Figtree,"Segoe UI",sans-serif;font-size:17px;line-height:1.55;color:#1D1A3B;background:#FFFFFF}
+a{color:#1D1A3B}a:hover{opacity:.8}a:focus-visible{outline:3px solid #E08A78;outline-offset:3px}
